@@ -1,6 +1,6 @@
-# 🛼 Skating in Wildwood
+# 🛹 Skating in Wildwood
 
-An original lane-dodger browser game: you're roller-skating down the
+An original lane-dodger browser game: you're skateboarding down the
 Wildwood, New Jersey boardwalk — four lanes of planks, beach and ocean on
 one side, shops and ride piers on the other — and absolutely everybody is
 standing in your way.
