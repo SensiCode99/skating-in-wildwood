@@ -28,6 +28,15 @@ wiping out.
 - **Pause:** P or the Pause button.
 - Your **best score** is saved in the browser (`localStorage`).
 
+## Controls
+
+| Action | Desktop | Mobile |
+|---|---|---|
+| Switch lane (up / down) | ↑ / ↓ arrow keys, or W / S | Swipe up / down, or tap the top / bottom half of the boardwalk |
+| Start / restart | Enter | Tap the on-screen button |
+| Pause | P | Pause button |
+| Mute | M | 🔊 button |
+
 ## Tech note
 
 One self-contained `index.html`: vanilla JavaScript and a `<canvas>`,
