@@ -1,3 +1,7 @@
+![Skating in Wildwood](assets/banner.svg)
+
+**▶ [Play free](https://games.sensicode99.com/skating-in-wildwood/)** · 📱 Mobile ready · [MIT License](LICENSE) · [All SensiCode99 games](https://games.sensicode99.com)
+
 # 🛹 Skating in Wildwood
 
 An original lane-dodger browser game: you're skateboarding down the
